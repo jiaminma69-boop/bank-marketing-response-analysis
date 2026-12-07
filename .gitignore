@@ -1,0 +1,26 @@
+# Python 虚拟环境
+.venv/
+venv/
+env/
+
+# IDE 配置
+.idea/
+.vscode/
+
+# 系统垃圾文件
+__MACOSX/
+.DS_Store
+.Rhistory
+
+# Python 缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 中间产物与备份
+*.zip
+bank.db
+
+# 私人草稿与抽样数据（不公开）
+产出/数分实习启动包-7天项目计划+简历骨架.md
+bank-additional/bank-additional.csv
