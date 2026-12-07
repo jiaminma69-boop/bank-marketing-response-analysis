@@ -13,7 +13,7 @@
 
 | 项目 | 说明 |
 |---|---|
-| 来源 | UCI Machine Learning Repository - Bank Marketing Dataset |
+| 来源 | UCI Machine Learning Repository - Bank Marketing Dataset（https://archive.ics.uci.edu/dataset/222/bank+marketing） |
 | 规模 | 41,188 条外呼记录，21 个字段（20 个特征 + 1 个标签） |
 | 标签 | y：是否认购定期存款（yes / no） |
 | 正负样本 | yes 4,640 / no 36,548，比例约 1:7.9，整体认购率 11.3% |
@@ -61,6 +61,7 @@ bank_project/
 └── 产出/
     ├── eda.ipynb             # 探索性分析
     ├── model.ipynb           # 特征工程、建模、评估、客户分层
+    ├── bank_marketing_analysis.sql  # SQL 分组与漏斗查询
     └── img/                  # 分析图表
 ```
 
